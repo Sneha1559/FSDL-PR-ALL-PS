@@ -1,0 +1,25 @@
+/* Default Light Theme */
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+/* Dark Theme */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}

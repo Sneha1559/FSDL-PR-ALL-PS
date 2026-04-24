@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #edb1b1;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  width: 180px;
+}
+
+img {
+  width: 100%;
+  border: 3px solid #333;   /* ✅ border added */
+  border-radius: 8px;       /* ✅ optional (makes it look better) */
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.1);
+}
+
+p {
+  margin: 5px 0;
+}

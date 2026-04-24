@@ -1,0 +1,27 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.cart {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.item {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+button {
+  padding: 5px 10px;
+  font-size: 16px;
+}

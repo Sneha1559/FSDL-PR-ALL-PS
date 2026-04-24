@@ -1,0 +1,52 @@
+<!-- 20. Create a Student Registration Form with fields 
+such as Name, Email, Gender, Course, and
+Address, and apply proper styling. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <!-- Name -->
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <!-- Course -->
+        <label>Course:</label>
+        <select>
+            <option>Select Course</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+            <option>M.Tech</option>
+        </select>
+
+        <!-- Address -->
+        <label>Address:</label>
+        <textarea placeholder="Enter your address"></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Register</button>
+    </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

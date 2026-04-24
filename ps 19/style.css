@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.box {
+    width: 50%;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #2575fc;
+}
+
+h3 {
+    color: #6a11cb;
+    border-bottom: 1px solid #ddd;
+}
+
+.info {
+    text-align: center;
+    color: gray;
+}
+
+button {
+    margin: 10px 0;
+    padding: 5px 10px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,45 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #f5f7fb;
+}
+
+/* Title */
+h2 {
+  margin-bottom: 10px;
+}
+
+/* Toggle spacing */
+label {
+  font-size: 16px;
+}
+
+/* Cards container */
+.box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Individual card */
+.box div {
+  background: white;
+  padding: 20px;
+  width: 120px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.box div:hover {
+  transform: translateY(-5px);
+}
+
+/* Price styling */
+.price {
+  font-size: 22px;
+  color: #4CAF50;
+  margin-top: 10px;
+}

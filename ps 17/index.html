@@ -1,0 +1,27 @@
+<!-- 17. Develop a Product Filtering System that 
+filters items based on category selection. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Filter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Product Filter System</h1>
+
+<!-- Filter Buttons -->
+<div class="filters">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('electronics')">Electronics</button>
+  <button onclick="filterProducts('clothing')">Clothing</button>
+  <button onclick="filterProducts('shoes')">Shoes</button>
+</div>
+
+<!-- Products Container -->
+<div id="productContainer" class="products"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

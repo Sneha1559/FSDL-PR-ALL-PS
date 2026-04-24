@@ -1,0 +1,39 @@
+<!-- 3. Create a Pricing Toggle Interface that switches between Monthly and 
+Yearly subscription plans and updates prices dynamically. -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pricing Toggle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Pricing Plans</h2>
+
+<label>
+  Monthly
+  <input type="checkbox" id="toggle">
+  Yearly
+</label>
+
+<div class="box">
+  <div>
+    <h3>Basic</h3>
+    <p class="price" data-month="10" data-year="100">$10</p>
+  </div>
+
+  <div>
+    <h3>Pro</h3>
+    <p class="price" data-month="20" data-year="200">$20</p>
+  </div>
+
+  <div>
+    <h3>Premium</h3>
+    <p class="price" data-month="30" data-year="300">$30</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

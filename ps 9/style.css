@@ -1,0 +1,20 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    width: 200px;
+    margin: auto;
+}
+li {
+    padding: 10px;
+    margin: 5px;
+    background-color: lightblue;
+    cursor: grab;
+    border-radius: 5px;
+}
+li.dragging {
+    opacity: 0.5;
+}

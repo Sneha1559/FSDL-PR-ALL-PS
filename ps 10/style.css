@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.faq-container {
+  width: 400px;
+  margin: 50px auto;
+}
+
+.faq {
+  background: white;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.question {
+  padding: 15px;
+  background: #007BFF;
+  color: white;
+  cursor: pointer;
+}
+
+.answer {
+  padding: 15px;
+  display: none;
+  background: #eee;
+}
