@@ -1,48 +1,30 @@
 let notes = JSON.parse(localStorage.getItem("notes")) || [];
+showNotes();
 
-// Load notes on page load
-window.onload = function () {
-    displayNotes();
-};
-
-// Add note
 function addNote() {
     let input = document.getElementById("noteInput");
-    let noteText = input.value.trim();
 
-    if (noteText === "") {
-        alert("Please enter a note!");
-        return;
-    }
+    if (input.value === "") return;
 
-    notes.push(noteText);
+    notes.push(input.value);
     localStorage.setItem("notes", JSON.stringify(notes));
 
     input.value = "";
-    displayNotes();
+    showNotes();
 }
 
-// Display notes
-function displayNotes() {
-    let container = document.getElementById("notesContainer");
-    container.innerHTML = "";
+function showNotes() {
+    let list = document.getElementById("notesList");
+    list.innerHTML = "";
 
-    notes.forEach((note, index) => {
-        let div = document.createElement("div");
-        div.className = "note";
-
-        div.innerHTML = `
-            ${note}
-            <button class="delete-btn" onclick="deleteNote(${index})">X</button>
-        `;
-
-        container.appendChild(div);
+    notes.forEach((note, i) => {
+        list.innerHTML += 
+        `<li>${note} <button onclick="deleteNote(${i})">X</button></li>`;
     });
 }
 
-// Delete note
-function deleteNote(index) {
-    notes.splice(index, 1);
+function deleteNote(i) {
+    notes.splice(i, 1);
     localStorage.setItem("notes", JSON.stringify(notes));
-    displayNotes();
+    showNotes();
 }

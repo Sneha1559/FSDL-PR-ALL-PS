@@ -1,26 +1,49 @@
-<!-- 17. Develop a Product Filtering System that 
-filters items based on category selection. -->
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Product Filter</title>
-  <link rel="stylesheet" href="style.css">
+    <title>Product Filter</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h1>Product Filter System</h1>
+<h2>Product Filtering System</h2>
 
-<!-- Filter Buttons -->
-<div class="filters">
-  <button onclick="filterProducts('all')">All</button>
-  <button onclick="filterProducts('electronics')">Electronics</button>
-  <button onclick="filterProducts('clothing')">Clothing</button>
-  <button onclick="filterProducts('shoes')">Shoes</button>
+<!-- Buttons -->
+<div class="buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('electronics')">Electronics</button>
+    <button onclick="filterSelection('clothes')">Clothes</button>
 </div>
 
-<!-- Products Container -->
-<div id="productContainer" class="products"></div>
+<!-- Products -->
+<div class="products">
+
+    <div class="product electronics">
+       <img src="jeans.jpg" alt="Jeans" />
+        <h3>Laptop</h3>
+        <p>₹50,000</p>
+    </div>
+
+    <div class="product clothes">
+       <img src="jeans.jpg" alt="Jeans" />
+        <h3>T-Shirt</h3>
+        <p>₹500</p>
+    </div>
+
+    <div class="product electronics">
+       <img src="jeans.jpg" alt="Jeans" />
+        <h3>Mobile</h3>
+        <p>₹20,000</p>
+    </div>
+
+    <div class="product clothes">
+        <img src="jeans.jpg" alt="Jeans" />
+        <h3>Jeans</h3>
+        <p>₹1,200</p>
+    </div>
+
+</div>
 
 <script src="script.js"></script>
 </body>

@@ -1,23 +1,18 @@
-<!-- 18. Build a Notes Application where users can add and 
-delete notes, with data stored using localStorage. -->
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
     <title>Notes App</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <h1>Notes App</h1>
+<h2>Notes App</h2>
 
-        <textarea id="noteInput" placeholder="Write your note..."></textarea>
-        <button onclick="addNote()">Add Note</button>
+<input id="noteInput" placeholder="Write note">
+<button onclick="addNote()">Add</button>
 
-        <div id="notesContainer"></div>
-    </div>
+<ul id="notesList"></ul>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

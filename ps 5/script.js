@@ -1,23 +1,14 @@
-const toggleBtn = document.getElementById("themeToggle");
-const body = document.body;
+// Apply saved theme on load
+if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark");
+}
 
-// Load saved theme on page load
-window.onload = () => {
-    const savedTheme = localStorage.getItem("theme");
-
-    if (savedTheme === "dark") {
-        body.classList.add("dark-mode");
-    }
-};
-
-// Toggle theme on button click
-toggleBtn.addEventListener("click", () => {
-    body.classList.toggle("dark-mode");
+function toggleTheme() {
+    document.body.classList.toggle("dark");
 
     // Save preference
-    if (body.classList.contains("dark-mode")) {
-        localStorage.setItem("theme", "dark");
-    } else {
-        localStorage.setItem("theme", "light");
-    }
-});
+    localStorage.setItem(
+        "theme",
+        document.body.classList.contains("dark") ? "dark" : "light"
+    );
+}
