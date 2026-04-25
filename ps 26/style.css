@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.chart-container {
+    display: flex;                 /* side by side */
+    justify-content: center;
+    gap: 40px;                    /* space between charts */
+    margin-top: 30px;
+}
+
+.chart-box {
+    width: 300px;                 /* control size */
+}

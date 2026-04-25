@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h1 {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+section {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+button {
+    padding: 8px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: darkblue;
+}
+.about h2{
+   color:yellow;
+}
+
+.about p:hover{
+    color:green;
+}

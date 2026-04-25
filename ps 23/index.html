@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Sneha's Portfolio</h1>
+
+    <!-- About -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>Hello! I am a Computer Engineering student.</p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>Skills</h2>
+        <p>1. HTML</p>
+        <progress  value="90" max="100"></progress>
+        <p>2. CSS</p>
+        <progress  value="60" max="100"></progress>
+        <p>3. JavaScript</p>
+        <progress value="50" max="100"></progress>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2>Projects</h2>
+        <p>1.Portfolio</p>
+        <p>2.Blog Layout</p>
+        <p>3.To-Do List</p>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>Contact</h2>
+        <input id="name" placeholder="Your Name"><br><br>
+        <textarea id="message" placeholder="Enter your message"></textarea><br><br>
+        <button onclick="showMessage()">Send</button>
+        <p id="msg"></p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

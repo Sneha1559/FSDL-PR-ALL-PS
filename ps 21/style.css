@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+table {
+    border-collapse: collapse;
+    margin: auto;
+    width: 90%;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+th {
+    background: #444;
+    color: white;
+}
+td {
+    background: #f2f2f2;
+}
+th:hover{
+    background:pink;
+}
+button:hover{
+    background:lightblue;
+}
+button{
+    margin:5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}

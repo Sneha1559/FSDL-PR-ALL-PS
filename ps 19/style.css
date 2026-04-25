@@ -1,37 +1,39 @@
 body {
     font-family: Arial;
-    background: linear-gradient(to right, #6a11cb, #2575fc);
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
 }
 
-.box {
-    width: 50%;
-    margin: 50px auto;
+.container {
+    width: 60%;
+    margin: auto;
     background: white;
     padding: 20px;
+    margin-top: 30px;
     border-radius: 10px;
 }
 
 h1 {
     text-align: center;
-    color: #2575fc;
+    color: #691e1e;
 }
 
-h3 {
-    color: #6a11cb;
-    border-bottom: 1px solid #ddd;
-}
-
-.info {
+.title {
     text-align: center;
     color: gray;
 }
 
-button {
-    margin: 10px 0;
-    padding: 5px 10px;
-    background: #2575fc;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+h2 {
+    color: #444;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style: circle;
+}
+
+section {
+    margin-bottom: 20px;
 }

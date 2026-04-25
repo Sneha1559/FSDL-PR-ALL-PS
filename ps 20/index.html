@@ -1,50 +1,53 @@
-<!-- 20. Create a Student Registration Form with fields 
-such as Name, Email, Gender, Course, and
-Address, and apply proper styling. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Student Registration Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <div class="container">
-    <h2>Student Registration Form</h2>
+    <h2>Student Registration</h2>
 
-    <form>
-        <!-- Name -->
-        <label>Name:</label>
-        <input type="text" placeholder="Enter your name" required>
+    <form onsubmit="showMsg(event)">
 
-        <!-- Email -->
-        <label>Email:</label>
-        <input type="email" placeholder="Enter your email" required>
-
-        <!-- Gender -->
-        <label>Gender:</label>
-        <div class="gender">
-            <input type="radio" name="gender"> Male
-            <input type="radio" name="gender"> Female
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
         </div>
 
-        <!-- Course -->
-        <label>Course:</label>
-        <select>
-            <option>Select Course</option>
-            <option>B.Tech</option>
-            <option>BCA</option>
-            <option>MCA</option>
-            <option>M.Tech</option>
-        </select>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
 
-        <!-- Address -->
-        <label>Address:</label>
-        <textarea placeholder="Enter your address"></textarea>
+        <div class="form-group">
+            <label>Gender:</label>
+            <div class="gender">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+        </div>
 
-        <!-- Submit -->
-        <button type="submit">Register</button>
+        <div class="form-group">
+            <label for="course">Course:</label>
+            <select id="course">
+                <option>Select Course</option>
+                <option>BCA</option>
+                <option>B.Tech</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Address:</label>
+            <textarea id="address" placeholder="Enter your address"></textarea>
+        </div>
+
+        <button type="button" onclick="showMsg()">Register</button>
+
     </form>
 </div>
 <script src="script.js"></script>

@@ -3,7 +3,6 @@ body {
     padding: 20px;
     background: linear-gradient(120deg, #ff9a9e, #fad0c4);
 }
-
 /* Inputs */
 input {
     padding: 8px;
@@ -11,7 +10,6 @@ input {
     border-radius: 6px;
     border: none;
 }
-
 /* Button */
 button {
     padding: 8px 12px;
@@ -21,11 +19,9 @@ button {
     color: white;
     cursor: pointer;
 }
-
 button:hover {
     background: #2575fc;
 }
-
 /* Skill Box */
 .skill-box {
     background: white;
@@ -33,14 +29,12 @@ button:hover {
     margin-top: 10px;
     border-radius: 10px;
 }
-
 /* Skill Bar */
 .skill-bar {
     width: 100%;
     background: #eee;
     border-radius: 20px;
 }
-
 /* Colorful Fill */
 .skill-fill {
     height: 20px;

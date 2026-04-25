@@ -1,52 +1,65 @@
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(to right, #6a11cb, #2575fc);
-    margin: 0;
-    padding: 0;
+    background-color: #f0f2f5;
 }
 
+/* Main container */
 .container {
-    width: 350px;
-    margin: 60px auto;
-    background: white;
-    padding: 25px;
+    width: 400px;
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 25px 30px;
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
 }
 
+/* Heading */
 h2 {
     text-align: center;
     margin-bottom: 20px;
 }
 
+/* Each field block */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Labels */
 label {
     display: block;
-    margin-top: 10px;
+    margin-bottom: 5px;
     font-weight: bold;
 }
 
-input, select, textarea {
+/* Inputs */
+input,
+select,
+textarea {
     width: 100%;
     padding: 8px;
-    margin-top: 5px;
-    border-radius: 5px;
     border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
 }
 
+/* Gender alignment */
 .gender {
-    margin-top: 5px;
+    display: flex;
+    gap: 20px;
 }
 
-.gender input {
-    width: auto;
-    margin-right: 5px;
+.gender label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 
+/* Button */
 button {
     width: 100%;
-    margin-top: 15px;
     padding: 10px;
-    background: #2575fc;
+    background-color: #007BFF;
     color: white;
     border: none;
     border-radius: 5px;
@@ -54,6 +67,10 @@ button {
     cursor: pointer;
 }
 
+/* Hover effect */
 button:hover {
-    background: #1a5edb;
+    background-color: #0056b3;
+}
+input[type="email"] {
+    color: red;
 }

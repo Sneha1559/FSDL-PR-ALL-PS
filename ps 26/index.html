@@ -1,0 +1,51 @@
+<!-- 26. Design a Pie and Doughnut Chart to represent 
+attendance distribution (Present, Absent, Leave). -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Chart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="chart-container">
+    
+    <div class="chart-box">
+        <h2>Pie Chart</h2>
+        <canvas id="pieChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h2>Doughnut Chart</h2>
+        <canvas id="doughnutChart"></canvas>
+    </div>
+</div>
+
+<script src="chart.umd.js"></script>
+
+<script>
+const data = {
+    labels: ["Present", "Absent", "Leave"],
+    datasets: [{
+        data: [60, 25, 15],
+        backgroundColor: ["green", "red", "orange"]
+    }]
+};
+
+// Pie Chart
+new Chart(document.getElementById("pieChart"), {
+    type: "pie",
+    data: data
+});
+
+// Doughnut Chart
+new Chart(document.getElementById("doughnutChart"), {
+    type: "doughnut",
+    data: data
+});
+</script>
+
+</body>
+</html>

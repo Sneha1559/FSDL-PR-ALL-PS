@@ -1,43 +1,64 @@
+<!-- 19. Design a Structured Resume Webpage including sections like 
+Objective, Education, Skills, Projects, and Contact Information. -->
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Resume</title>
+    <title>My Resume</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="box">
-    <h1>Sneha Ingale</h1>
-    <p class="info">📧 sneha@email.com | 📞 1234567890</p>
+<div class="container">
 
-    <h3>Objective</h3>
-    <p>To build a strong career in software development.</p>
+    <h1>Sneha Namdev Ingale</h1>
+    <p class="title">Computer Engineering Student</p>
 
-    <h3>Education</h3>
-    <ul>
-        <li>B.E Computer Engineering</li>
-        <li>HSC</li>
-        <li>SSC</li>
-    </ul>
+    <!-- Objective -->
+    <section>
+        <h2>Objective</h2>
+        <p>
+            To obtain a challenging position where I can use my technical skills 
+            and grow in the field of software development.
+        </p>
+    </section>
 
-    <h3>Skills</h3>
-    <button onclick="toggleSkills()">Show/Hide Skills</button>
-    <ul id="skills">
-        <li>HTML, CSS, JS</li>
-        <li>Java, Python</li>
-    </ul>
+    <!-- Education -->
+    <section>
+        <h2>Education</h2>
+        <p>B.Tech Computer Engineer</p>
+        <p>12th SSDM</p>
+    </section>
 
-    <h3>Projects</h3>
-    <ul>
-        <li>Book Store Website</li>
-        <li>Portfolio Website</li>
-    </ul>
+    <!-- Skills -->
+    <section>
+        <h2>Skills</h2>
+        <p>Web Dev: HTML , CSS , JS
+           <br>DSA 
+           <br> CPP
+        </p>
+        
+    </section>
 
-    <h3>Contact</h3>
-    <p>Pune, Maharashtra</p>
+    <!-- Projects -->
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li>Portfolio Website</li>
+            <li>Image Gallery with Filter</li>
+            <li>Skill Bar Web App</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>Contact Information</h2>
+        <p>Email: sneha@example.com</p>
+        <p>Phone: 1234567890</p>
+    </section>
+
+    <button onclick="sayHello()">Click Me</button>
 </div>
-
 <script src="script.js"></script>
 </body>
 </html>
