@@ -1,22 +1,40 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Student Performance</title>
-    <link rel="stylesheet" href="style.css">
-</head>
 <body>
 
-<h2>Student Performance Dashboard</h2>
+<h2>Student Performance</h2>
 
-<div class="container">
-    <canvas id="marksChart"></canvas>
-    <canvas id="attendanceChart"></canvas>
-    <canvas id="progressChart"></canvas>
-</div>
+<canvas id="bar"></canvas>
+<canvas id="line"></canvas>
+<canvas id="pie"></canvas>
 
-<!-- OFFLINE Chart.js -->
 <script src="chart.umd.js"></script>
 
-<script src="script.js"></script>
+<script>
+let labels = ["Math", "Science", "English"];
+
+let marks = [80, 70, 90];
+let attendance = [90, 85, 95];
+let progress = [75, 80, 85];
+
+// Bar (Marks)
+new Chart(bar, {
+  type: "bar",
+  data: { labels, datasets: [{ label:"Marks", data: marks }] }
+});
+
+// Line (Attendance)
+new Chart(line, {
+  type: "line",
+  data: { labels, datasets: [{ label:"Attendance", data: attendance }] }
+});
+
+// Pie (Progress)
+new Chart(pie, {
+  type: "pie",
+  data: { labels, datasets: [{ data: progress }] }
+});
+</script>
+
 </body>
 </html>

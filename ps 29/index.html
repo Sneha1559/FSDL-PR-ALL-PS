@@ -1,23 +1,30 @@
 <!DOCTYPE html>
-<html>
-<head>
-    <title>Student Record</title>
-    <link rel="stylesheet" href="style.css">
-</head>
 <body>
 
-<div class="container">
-    <h2>Student Record System</h2>
+<h2>Student Record</h2>
 
-    <input type="text" id="name" placeholder="Name">
-    <input type="text" id="roll" placeholder="Roll No">
-    <input type="text" id="branch" placeholder="Branch">
+<input id="n" placeholder="Name">
+<input id="r" placeholder="Roll">
+<input id="b" placeholder="Branch">
 
-    <button onclick="addStudent()">Add Student</button>
+<button onclick="a()">Add</button>
+<button onclick="s()">Show</button>
 
-    <ol id="studentList"></ol>
-</div>
+<ul id="l"></ul>
 
-<script src="script.js"></script>
+<script>
+a=()=>{
+  let d=JSON.parse(localStorage.s||"[]");
+  d.push({n:n.value,r:r.value,b:b.value});
+  localStorage.s=JSON.stringify(d);
+  n.value=r.value=b.value="";
+}
+
+s=()=>{
+  l.innerHTML=JSON.parse(localStorage.s||"[]")
+  .map(x=>`<li>${x.n}-${x.r}-${x.b}</li>`).join("")
+}
+</script>
+
 </body>
 </html>

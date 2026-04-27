@@ -7,7 +7,6 @@ body {
   height: 100vh;
   margin: 0;
 }
-
 .container {
   text-align: center;
   background: white;
@@ -15,12 +14,10 @@ body {
   border-radius: 10px;
   
 }
-
 #display {
   font-size: 40px;
   margin: 20px 0;
 }
-
 button {
   padding: 10px 20px;
   margin: 5px;
@@ -30,7 +27,6 @@ button {
   cursor: pointer;
   border-radius: 5px;
 }
-
 button:hover {
   background: #007bff;
 }

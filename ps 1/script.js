@@ -12,5 +12,6 @@ searchBox.addEventListener("keyup", function () {
         } else {
             row.style.display = "none";
         }
-    });
+    })
+    ;
 });

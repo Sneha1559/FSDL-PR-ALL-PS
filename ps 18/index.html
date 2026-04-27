@@ -1,18 +1,40 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
 <html>
-<head>
-    <title>Notes App</title>
+  <head>
+    <title>Sneha Notes App</title>
     <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  </head>
+  
+  <body>
+    <h2>Notes App</h2>
 
-<h2>Notes App</h2>
-
-<input id="noteInput" placeholder="Write note">
-<button onclick="addNote()">Add</button>
-
-<ul id="notesList"></ul>
-
-<script src="script.js"></script>
-</body>
+    <input id="note" placeholder="Enter Note">
+    <button onclick="add()">Add Note</button>
+    
+    <ol id="list"></ol>
+    
+    <script>
+      
+      let list=document.getElementById("list");
+      
+      function show(){
+        list.innerHTML=localStorage.notes || "";
+      }
+      
+      function add(){
+        let n=document.getElementById("note").value;
+        list.innerHTML+=`<li>${n} <button onclick="del(this)">Delete</button></li>`;
+        localStorage.notes=list.innerHTML;
+        
+        document.getElementById("note").value= "";
+        
+      }
+      
+      function del(e){
+        e.parentElement.remove();
+        localStorage.notes=list.innerHTML;
+      } 
+      show();
+    </script>
+  </body>
 </html>

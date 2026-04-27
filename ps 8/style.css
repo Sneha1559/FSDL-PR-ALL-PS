@@ -19,13 +19,12 @@ img {
   width: 100%;
   border: 3px solid #333;   /* ✅ border added */
   border-radius: 8px;       /* ✅ optional (makes it look better) */
-  transition: 0.3s;
+  transition: 0.4s;
 }
 
 img:hover {
   transform: scale(1.1);
 }
-
 p {
   margin: 5px 0;
 }

@@ -1,34 +1,55 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Weather Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
+    <head>
+        <title>Weather Dashboard</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
 <body>
 
-<h1>Weekly Weather Dashboard</h1>
+<h2>Weather Dashboard</h2>
 
-<div class="container">
+<canvas id="c1"></canvas>
+<canvas id="c2"></canvas>
+<canvas id="c3"></canvas>
 
-    <div class="chart-box">
-        <h2>Temperature (°C)</h2>
-        <canvas id="lineChart"></canvas>
-    </div>
-
-    <div class="chart-box">
-        <h2>Rainfall (mm)</h2>
-        <canvas id="barChart"></canvas>
-    </div>
-
-    <div class="chart-box">
-        <h2>Weather Distribution</h2>
-        <canvas id="pieChart"></canvas>
-    </div>
-
-</div>
 <script src="chart.umd.js"></script>
-<script src="script.js"></script>
+
+<script>
+const d=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+
+new Chart(c1,{
+    type:"line",
+    data:{
+        labels:d,
+        datasets:[{
+            data:[30,32,31,29,33,35,34],
+            borderColor:"blue"
+        }]
+    }
+});
+
+new Chart(c2,{
+    type:"bar",
+    data:{
+        labels:d,
+        datasets:[{
+            data:[5,10,3,8,2,0,4],
+            backgroundColor:"green"
+        }]
+    }
+});
+
+new Chart(c3,{
+    type:"pie",
+    data:{
+        labels:["Sunny","Rainy","Cloudy"],
+        datasets:[{
+            data:[3,2,2],
+            backgroundColor:["orange","blue","gray"]
+        }]
+    }
+});
+</script>
 
 </body>
 </html>

@@ -1,18 +1,36 @@
-body {
-    font-family: Arial;
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
     text-align: center;
+    padding: 20px;
 }
-
-input {
-    padding: 8px;
+input{
+    padding: 10px;
     width: 200px;
+    margin-right: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
 }
-
-button {
-    padding: 8px;
-    margin: 5px;
+button{
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
 }
-
-li {
-    margin: 5px;
+ol{
+    list-style-type: decimal;
+    padding-left: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+li{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }

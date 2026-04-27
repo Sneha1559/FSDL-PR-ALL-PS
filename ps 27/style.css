@@ -1,23 +1,14 @@
-body {
-    font-family: Arial;
+body{
     text-align: center;
-    background: #f4f4f4;
+    font-family: Arial;
+}
+canvas{
+    margin-top: 20px;
+}
+.chart-container {
+    display: flex;                 /* side by side */
+    justify-content: center;
+    gap: 40px;                    /* space between charts */
+    margin-top: 30px;
 }
 
-h1 {
-    margin: 20px;
-}
-
-.container {
-    display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
-}
-
-.chart-box {
-    width: 300px;
-    background: white;
-    padding: 15px;
-    margin: 10px;
-    border-radius: 10px;
-}
